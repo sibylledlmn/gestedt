@@ -1,0 +1,20 @@
+{
+  "name": "Gest'EDT",
+  "short_name": "Gest'EDT",
+  "start_url": "/sae_edt_iut_info/gestion-edt/index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#E89C2C",
+  "icons": [
+    {
+      "src": "/sae_edt_iut_info/gestion-edt/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/sae_edt_iut_info/gestion-edt/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+vendor/
+.idea/
+includes/bdd_local.php
+includes/mail_local.php
+sql/dump.sql
+mail/mail_debug.log
